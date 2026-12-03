@@ -1,41 +1,133 @@
-/* ==========================================================
-   My section's styles
-   Every page in this section uses this one file.
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;700&display=swap");
 
-   Pages in this main folder link to it with:
-       <link rel="stylesheet" href="style.css">
-   Pages inside warm-ups, classwork, and projects use ../ to go up a folder:
-       <link rel="stylesheet" href="../style.css">
-
-   We'll write styles here starting Monday.
-   ========================================================== */
-body { 
-    margin: 0;
-    padding: 1px;
-    
-    font-family: times new roman, times, serif;
-    background-color: #ec7bd4;
-    color:rgb(0, 241, 20);
-    line-height: 1.5;
-    min-height: 100vh;
-    font-size: 1.7rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
+/* ===== My portfolio stylesheet ===== */
+* {
+  box-sizing: border-box;
 }
 
-h1 {
-    color: #ec7bd4;
-    margin: 15px
+body {
+  margin: 0;
+  font-family: "Work Sans", sans-serif;
+  background-color: #1eeb2b;
+  color: #2b2d42;
+  line-height: 1.6;
 }
-h2 {
-    color: #ec7bd4;
-    margin: 20px
+
+h1,
+h2,
+h3 {
+  font-family: "Space Mono", monospace;
 }
-a:hover{
-    color:white; }
-a:visited
- {color: white;}
-a:active{
-    color: white;}
+
+a {
+  color: #023e8a;
+}
+
+/* ----- Nav bar ----- */
+header {
+  background-color: #023e8a;
+}
+
+nav {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+/* ----- Portfolio home page ----- */
+
+.hero {
+  background-color: #023e8a;
+  color: #ffffff;
+  padding: 48px 32px;
+  border-radius: 16px;
+}
+
+.hello {
+  color: #90e0ef;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 48px;
+  margin: 8px 0;
+}
+
+.about,
+.featured,
+.all-work {
+  padding: 24px 0;
+}
+
+.cards {
+  display: flex;
+  gap: 24px;
+}
+
+.card {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  border-top: 6px solid #90e0ef;
+}
+
+.card a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.work-links {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+.work-links a {
+  display: inline-block;
+  border: 2px solid #023e8a;
+  font-weight: bold;
+  padding: 8px 18px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+}
