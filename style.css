@@ -131,3 +131,26 @@ footer {
   text-align: center;
   padding: 24px;
 }
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 8px;
+}
+@media (max-width: 600px) {
+  .cards {
+    flex-direction: column;
+  }
+
+  .work-links {
+    flex-direction: column;
+  }
+
+  .hero {
+    padding: 32px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+}
